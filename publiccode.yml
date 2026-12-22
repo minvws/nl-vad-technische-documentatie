@@ -1,0 +1,60 @@
+publiccodeYmlVersion: "0.5"
+name: VAD technische documentatie
+url: https://github.com/minvws/nl-vad-technische-documentatie
+platforms:
+  - web
+categories:
+  - application-development
+developmentStatus: development
+softwareType: standalone/backend
+intendedAudience:
+  countries:
+    - NL
+  scope:
+    - government
+    - healthcare
+
+description:
+  nl:
+    shortDescription: >-
+       Technische documentatie om de Vertrouwde Authenticatiedienst te implementeren
+    longDescription: |
+       De Vertrouwde Authenticatie Dienst (VAD) is een dienst waarmee burgers één keer inloggen
+       (via DigiD) om vanuit hun gezondheidsapp veilig gegevens uit te wisselen met meerdere zorgaanbieders. 
+       Om privacygevoelige gegevens te beschermen, zet de VAD in samenwerking met de PRS (Pseudoniemen Referentieservice) identiteitsgegevens om in veilige pseudoniemen en versleutelde codes. Daarnaast legt de VAD per sessie vast dat de gebruiker akkoord geeft om gegevens op te halen bij de zorgaanbieder. Met dit tijdelijke digitale bewijs weet de zorgaanbieder zeker dat de gebruiker zelf aanwezig is en hiermee instemt.
+    features:
+      - Eénmalige authenticatie
+      - privacy-vriendelijke pseudonimisering (i.s.m. de PRS)
+      - uitgeven van tijdelijke wilsuitingsbewijzen
+description:
+  en:
+    shortDescription: >-
+      Technical documentation for implementing the Trusted Authentication Service (VAD)
+    longDescription: |
+      The Vertrouwde Authenticatie Dienst) enables citizens to log in once
+      (via DigiD) to securely exchange data from their health app with multiple healthcare providers.
+      To protect privacy-sensitive data, the VAD, in collaboration with the PRS (Pseudonym Reference Service), converts identity data into secure pseudonyms and encrypted codes. Additionally, for each session, the VAD records that the user has agreed to retrieve data from the healthcare provider. With this temporary digital proof, the healthcare provider can be certain that the user is actually present and consents to this.
+    features:
+      - Single sign-on authentication
+      - Privacy-friendly pseudonymization (in collaboration with the PRS)
+      - Issuance of temporary proof of consent tokens
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: iRealisatie - Team Mijn Gezondheidsoverzicht
+      email: maintainer@irealisatie.nl
+      affiliation: Ministerie van Volksgezondheid, Welzijn en Sport
+
+organisation:
+  uri: https://www.rijksoverheid.nl/ministeries/ministerie-van-volksgezondheid-welzijn-en-sport
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en

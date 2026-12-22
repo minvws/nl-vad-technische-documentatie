@@ -1,0 +1,160 @@
+:root {
+  --vad-border: #d7e1e6;
+  --vad-danger: #a63d40;
+  --vad-ink: #172b35;
+  --vad-muted: #52656f;
+  --vad-navy: #003b5c;
+  --vad-success: #147d64;
+  --vad-warning: #a66000;
+}
+
+.page-header a.brand,
+.page-header a.brand:visited,
+.page-header a.brand:hover {
+  align-self: center;
+  background: transparent;
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding: 0.25rem 0.5rem;
+  text-decoration: none;
+}
+
+.status {
+  border: 1px solid var(--vad-border);
+  border-top: 0.2rem solid var(--vad-border);
+  border-radius: 0.2rem;
+}
+
+.status>span {
+  font-weight: 600;
+}
+
+.status.vastgesteld {
+  border-top-color: var(--vad-success);
+  background: #edf8f4;
+  color: #0e5f4d;
+}
+
+.status.vad-besluit {
+  border-top-color: var(--vad-warning);
+  background: #fff7e8;
+  color: #7b4900;
+}
+
+.status.nog-uit-te-vragen {
+  border-top-color: var(--vad-danger);
+  background: #fff0f0;
+  color: #7d262b;
+}
+
+.status.externe-norm {
+  border-top-color: #6b5ca5;
+  background: #f4f1fb;
+  color: #51427f;
+}
+
+.status-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.status-chip {
+  align-items: center;
+  border-radius: 999px;
+  display: inline-flex;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 0.35rem 0.65rem;
+  white-space: nowrap;
+}
+
+.status-chip::before {
+  background: currentColor;
+  border-radius: 50%;
+  content: "";
+  display: inline-block;
+  flex: 0 0 0.55rem;
+  height: 0.55rem;
+  width: 0.55rem;
+}
+
+.status-chip--decision {
+  background: #fff0cf;
+  color: #7b4900;
+}
+
+.status-chip--question {
+  background: #ffe0e2;
+  color: #7d262b;
+}
+
+.status-chip--fixed {
+  background: #dff4ed;
+  color: #0e5f4d;
+}
+
+.status-chip--external {
+  background: #e9e4f8;
+  color: #51427f;
+}
+
+.endpoint {
+  background: #102d3d;
+  border-radius: 0.35rem;
+  color: #fff;
+  font: 700 1.1rem ui-monospace, SFMono-Regular, Consolas, monospace;
+  letter-spacing: 0.02em;
+  margin: 1rem 0;
+  overflow-x: auto;
+  padding: 0.85rem 1rem;
+  white-space: nowrap;
+}
+
+.highlight,
+.highlight pre,
+pre.mermaid {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.highlight pre,
+pre.mermaid {
+  display: block;
+}
+
+div[class*="highlight-"] {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 0.375rem;
+  color: #e6edf3;
+}
+
+div[class*="highlight-"] pre {
+  background: transparent;
+  border-radius: inherit;
+  color: inherit;
+  font: 0.875rem/1.6 ui-monospace, SFMono-Regular, Consolas, monospace;
+  padding: 1rem 1.125rem;
+}
+
+/* Subtiele links in de lopende tekst; verwijder dit blok om terug te gaan */
+main section a.reference,
+main section a.reference:visited {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--vad-navy) 40%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+main section a.reference:hover,
+main section a.reference:focus-visible {
+  color: var(--vad-navy);
+  text-decoration-color: currentColor;
+}

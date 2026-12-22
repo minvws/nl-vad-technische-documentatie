@@ -1,0 +1,8 @@
+Copyright (c) 2026 De Staat der Nederlanden, Ministerie van Volksgezondheid, Welzijn en Sport.
+
+Licensed under the EUROPEAN UNION PUBLIC LICENCE v. 1.2, except for the
+documentation in the directory 'docs', which is released under CC0 1.0.
+
+SPDX-License-Identifier: EUPL-1.2
+SPDX-License-Identifier: CC0-1.0
+

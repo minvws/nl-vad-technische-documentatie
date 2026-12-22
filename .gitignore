@@ -1,0 +1,8 @@
+.venv/
+docs/_build/
+__pycache__/
+*.py[cod]
+_build/*
+node_modules/
+docs/_static/mermaid.min.js
+docs/_static/d3.min.js

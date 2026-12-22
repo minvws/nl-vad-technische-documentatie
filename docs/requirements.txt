@@ -1,0 +1,7 @@
+Sphinx==8.2.3
+sphinx-icore-open-theme==1.2.0
+myst-parser==4.0.1
+sphinxcontrib-mermaid==1.2.3
+sphinx-autobuild==2025.8.25
+starlette>=1.7.0
+sphinx-design==0.7.0

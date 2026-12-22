@@ -1,0 +1,55 @@
+{% extends "sphinx_icore_open/layout.html" %}
+
+{% block scripts %}
+<script type="importmap">{"imports": {"mermaid.mjs": "{{ pathto('_static/mermaid.mjs', 1) }}"}}</script>
+{{ super() }}
+{% endblock %}
+
+{% block extrahead %}
+{{ super() }}
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("main.sidemenu nav a.current").forEach((link) => {
+      link.setAttribute("aria-current", "page");
+    });
+  });
+</script>
+{% endblock %}
+
+{% block document %}
+<div class="content-wrapper">
+  {% if pagename == "search" %}
+  {% block body %}{% endblock %}
+  {% else %}
+  {{ body }}
+  {% endif %}
+</div>
+{% endblock %}
+
+{% block header %}
+<header class="page-header">
+  <nav aria-label="{{ _('Main Navigation') }}" class="collapsible">
+    <a href="{{ pathto('', 1) }}" class="brand">VAD</a>
+
+    <div class="collapsing-element">
+      <ul>
+        <li><a href="{{ pathto('', 1) }}">{{ _('Home') }}</a></li>
+      </ul>
+      <div>
+        <form name="header_search" class="inline" action="{{ pathto('search') }}" method="get">
+          <div>
+            <div class="combined-field">
+              <input type="text" name="q" placeholder="{{ _('Search') }}" aria-label="{{ _('Search') }}"
+                autocomplete="off" autocapitalize="off" spellcheck="false" />
+              <button type="submit">
+                <span class="icon icon-search" aria-hidden="true"></span>
+                <span class="visually-hidden">{{ _('Search') }}</span>
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </nav>
+</header>
+{% endblock %}
